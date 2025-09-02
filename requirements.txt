@@ -1,0 +1,52 @@
+# Dependencias para el Bloqueador de Sitios Web
+# Instalar con: pip install -r requirements.txt
+
+# GUI y interfaz gráfica (tkinter viene incluido con Python)
+# No se requieren dependencias externas para tkinter
+
+# Para crear ejecutables
+pyinstaller>=5.0.0
+
+# Para manejo de archivos y sistema
+# pathlib viene incluido con Python 3.4+
+# os, sys, shutil vienen incluidos
+
+# Para criptografía y hashing (incluidos en Python)
+# hashlib viene incluido
+# secrets viene incluido con Python 3.6+
+
+# Para manejo de JSON y tiempo (incluidos)
+# json viene incluido
+# datetime viene incluido
+# time viene incluido
+
+# Para threading (incluido)
+# threading viene incluido
+
+# Dependencias opcionales para funcionalidades avanzadas:
+
+# Para notificaciones del sistema (opcional)
+# plyer>=2.0.0
+
+# Para códigos QR (opcional)
+# qrcode>=7.0.0
+# pillow>=8.0.0
+
+# Para interfaz más moderna (opcional)
+# customtkinter>=5.0.0
+
+# Para iconos en la bandeja del sistema (opcional)
+# pystray>=0.19.0
+
+# Para logging avanzado (opcional)
+# loguru>=0.6.0
+
+# Para configuración avanzada (opcional)
+# pyyaml>=6.0.0
+
+# Para detección de procesos (opcional)
+# psutil>=5.8.0
+
+# NOTA: Este proyecto está diseñado para funcionar solo con
+# las librerías estándar de Python para máxima compatibilidad.
+# Las dependencias opcionales pueden instalarse según necesidad.

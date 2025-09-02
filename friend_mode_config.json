@@ -1,0 +1,9 @@
+{
+  "friend_email": "test@example.com",
+  "sender_email": "",
+  "sender_password": "",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "alternative_method": "note",
+  "note_service": "pastebin"
+}

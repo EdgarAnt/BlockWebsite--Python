@@ -1,0 +1,167 @@
+2025-08-31 15:05:27 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:05:27 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:07:15 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:07:15 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:08:56 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:09:08 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:09:08 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:09:26 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:11:43 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:11:43 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:12:26 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:12:26 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:12:38 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:18:47 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:18:47 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:19:01 | WARNING  | [UNLOCK_FAILED] Intento de desbloqueo FALLIDO - Método: PASSWORD
+2025-08-31 15:19:25 | INFO     | [SITES_ADDED] Sitios añadidos: youtube.co
+2025-08-31 15:19:38 | INFO     | [SITES_REMOVED] Sitios eliminados: youtube.co
+2025-08-31 15:19:55 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:19:55 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:19:55 | ERROR    | [ERROR] Error BLOCK_FAILED: No se pudo iniciar el bloqueo. Ejecuta como administrador.
+2025-08-31 15:20:14 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:21:46 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:21:46 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:21:49 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:21:49 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:22:29 | INFO     | [UNLOCK_SUCCESS] Intento de desbloqueo EXITOSO - Método: PASSWORD
+2025-08-31 15:22:29 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 15:29:15 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:29:15 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:30:57 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:30:59 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:31:03 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:31:03 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:31:12 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:31:12 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:31:57 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 15:33:28 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:33:28 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:33:40 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:33:40 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:33:40 | ERROR    | [ERROR] Error BLOCK_FAILED: No se pudo iniciar el bloqueo. Ejecuta como administrador.
+2025-08-31 15:33:47 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:33:51 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 15:33:54 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:33:54 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:33:59 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:33:59 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:34:28 | WARNING  | [UNLOCK_FAILED] Intento de desbloqueo FALLIDO - Método: PASSWORD
+2025-08-31 15:34:36 | INFO     | [UNLOCK_SUCCESS] Intento de desbloqueo EXITOSO - Método: PASSWORD
+2025-08-31 15:34:36 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 15:36:28 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:36:28 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:36:31 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:36:31 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:36:34 | ERROR    | [ERROR] Error ADMIN_REQUIRED: Se requieren permisos de administrador para bloquear sitios. Ejecuta la aplicación como administrador.
+2025-08-31 15:36:35 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:36:35 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:37:06 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:37:06 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:37:21 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:37:21 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:37:54 | INFO     | [UNLOCK_SUCCESS] Intento de desbloqueo EXITOSO - Método: PASSWORD
+2025-08-31 15:37:54 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 15:45:47 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:45:47 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:45:51 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:45:51 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:45:53 | ERROR    | [ERROR] Error ADMIN_REQUIRED: Se requieren permisos de administrador para bloquear sitios. Ejecuta la aplicación como administrador.
+2025-08-31 15:45:54 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:45:54 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:46:07 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 15:46:07 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 15:46:09 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 15:46:09 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 15:48:12 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: AUTO
+2025-08-31 16:07:38 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:07:38 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:07:43 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 16:07:43 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:07:45 | ERROR    | [ERROR] Error ADMIN_REQUIRED: Se requieren permisos de administrador para bloquear sitios. Ejecuta la aplicación como administrador.
+2025-08-31 16:07:45 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:07:45 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:08:06 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:08:06 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:08:08 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 16:08:08 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:10:19 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:10:20 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo
+2025-08-31 16:10:26 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:10:28 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo
+2025-08-31 16:10:35 | WARNING  | [UNLOCK_FAILED] Intento de desbloqueo FALLIDO - Método: PASSWORD
+2025-08-31 16:11:02 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:11:04 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo
+2025-08-31 16:17:09 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 16:17:11 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 16:17:15 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 16:18:22 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:18:22 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:18:50 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 16:18:50 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:18:52 | ERROR    | [ERROR] Error ADMIN_REQUIRED: Se requieren permisos de administrador para bloquear sitios. Ejecuta la aplicación como administrador.
+2025-08-31 16:18:52 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:18:52 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:18:58 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 16:19:02 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:19:02 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:19:04 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 16:19:04 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:19:30 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:19:32 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo
+2025-08-31 16:19:43 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:19:45 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo
+2025-08-31 16:25:24 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:25:24 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:25:28 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 16:25:28 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:25:30 | ERROR    | [ERROR] Error ADMIN_REQUIRED: Se requieren permisos de administrador para bloquear sitios. Ejecuta la aplicación como administrador.
+2025-08-31 16:25:30 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:25:30 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:25:35 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 16:25:40 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 16:25:50 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:25:50 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:25:52 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 2 min
+2025-08-31 16:25:52 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:26:18 | INFO     | [UNLOCK_SUCCESS] Intento de desbloqueo EXITOSO - Método: PASSWORD
+2025-08-31 16:26:18 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:26:19 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo. Verifica los permisos de administrador.
+2025-08-31 16:33:47 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:33:47 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:34:15 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:34:15 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:44:54 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:44:56 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo. Verifica los permisos de administrador.
+2025-08-31 16:45:04 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:45:04 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:45:15 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:45:15 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:46:51 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:46:52 | ERROR    | [ERROR] Error STOP_BLOCK_ERROR: No se pudo detener el bloqueo. Verifica los permisos de administrador.
+2025-08-31 16:51:04 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:51:04 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:51:09 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:51:09 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:52:30 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:52:30 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:53:29 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:53:34 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:53:34 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:54:28 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:54:34 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:54:34 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:54:37 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:54:45 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:54:45 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:55:30 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:55:30 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:55:36 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:55:36 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:56:05 | INFO     | [BLOCK_END] Bloqueo finalizado - Método: MANUAL
+2025-08-31 16:58:47 | INFO     | [SYSTEM] Evento del sistema: Aplicación cerrada
+2025-08-31 16:58:52 | INFO     | [INFO] Sistema de logging iniciado
+2025-08-31 16:58:52 | INFO     | [SYSTEM] Evento del sistema: Aplicación iniciada
+2025-08-31 16:58:54 | INFO     | [BLOCK_START] Bloqueo iniciado - Sitios: 4, Duración: 1 min
+2025-08-31 16:58:54 | INFO     | [PASSWORD_GEN] Contraseña generada - Longitud: 8, Método: alphanumeric
+2025-08-31 16:59:09 | WARNING  | [UNLOCK_FAILED] Intento de desbloqueo FALLIDO - Método: PASSWORD
